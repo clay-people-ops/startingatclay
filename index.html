@@ -688,10 +688,9 @@ h1 { composes: t-h1; }
   .events .events-ps { margin-top: 6px; font-size: 14px; }
   @media (max-width: 640px) { .events { flex-direction: column; align-items: flex-start; padding: 24px; gap: 12px; } .events-art { width: 56px; height: 56px; } }
 
-  /* ── Timing banner (logistics) ── */
-  .timing { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 12px 0 4px; padding: 14px 20px; background: var(--lead-300); color: var(--lead-ink); border-radius: var(--radius-lg); }
-  .timing-label { font-family: var(--font-mono); font-variation-settings: "MONO" 0.5; font-weight: 600; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
-  .timing-text { font-family: var(--font-display); font-weight: 500; font-size: clamp(18px, 2vw, 22px); letter-spacing: -0.015em; line-height: 1.2; }
+  /* ── Timing highlight (e.g. "within 3 days of signing your offer") ── */
+  .item-p { margin: 8px 0 0; }
+  mark.when { background: var(--lead-200); color: var(--lead-ink); font-weight: 600; padding: 1px 6px; border-radius: var(--radius-xs); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 </style>
 </head><body>
 <nav class="topnav">
@@ -766,11 +765,9 @@ h1 { composes: t-h1; }
       <li>
         <div class="box" role="checkbox" aria-checked="false" tabindex="0"></div>
         <div class="txt"><span class="lead-line">Book onboarding travel (if outside NYC)</span>
-          <div class="timing"><span class="timing-label">When to book</span><span class="timing-text">Within 3 days of signing your offer</span></div>
           <p class="task-intro">We invite every Claymate to onboard at Clay HQ for their first two weeks.</p>
           <ul class="mini-steps">
-            <li>You will receive a Navan guest invite so you can book your flight and hotel.</li>
-            <li>If you have not received your Navan invite within a week of signing your offer, please contact <a href="mailto:onboarding@clay.com">onboarding@clay.com</a></li>
+            <li><mark class="when">Within 3 days of signing your offer</mark>, you will receive a Navan guest invite so you can book your flight and hotel. If you have not received this invite after that, please contact <a href="mailto:onboarding@clay.com">onboarding@clay.com</a></li>
             <li>When booking, please refer to our <a href="https://clayrun.notion.site/Travel-Policy-b68ec86b687745f298afc6a4a7ba4910" target="_blank" rel="noopener">travel policy</a>.</li>
             <li>If, based on the booking options, you need to book something outside of policy, please email <a href="mailto:onboarding@clay.com">onboarding@clay.com</a> to explain and we can approve on the backend.</li>
           </ul>
@@ -824,14 +821,16 @@ h1 { composes: t-h1; }
 
     <div class="day-label">3 days before</div>
     <ul class="checklist">
-      <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line"><strong>Set up your Okta account.</strong></span> You will receive an email from Okta at your personal email with instructions for setting up your account and Clay email. If you don't see it, please check your spam or junk folder, since it's easy to miss. Set it up as soon as you can, since it will enable you to access the rest of your tools. If you don't have access by 3 days before starting, please let us know at <a href="mailto:onboarding@clay.com">onboarding@clay.com</a>.</div></li>
+      <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line"><strong>Set up your Okta account.</strong></span>
+        <p class="item-p"><mark class="when">3 days before your start date</mark>, you will receive an email from Okta at your personal email with instructions for setting up your account and Clay email. If you don't see it, please check your spam or junk folder, since it's easy to miss.</p>
+        <p class="item-p">Set it up as soon as you can, since it will enable you to access the rest of your tools. If you don't receive the Okta invite that day, please reach out to <a href="mailto:onboarding@clay.com">onboarding@clay.com</a>.</p></div></li>
       <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">Download Parkday to order lunch.</span> Menu drops Sunday night — order by 9am Monday.</div></li>
       <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">For anyone US-based and traveling, gather I-9 documents to bring.</span> We will need to see these in-person. <a href="https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents" target="_blank" rel="noopener">Acceptable documents →</a></div></li>
     </ul>
 
     <div class="day-label">Sunday</div>
     <ul class="checklist">
-      <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">Order lunch on Parkday before 9am.</span> We recommend ordering for the whole week.</div></li>
+      <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">Order lunch on Parkday by 9am on Monday.</span> We recommend ordering for the whole week.</div></li>
       <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">For NYC-based Claymates, gather I-9 documents to bring Monday.</span> <a href="https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents" target="_blank" rel="noopener">Acceptable documents →</a></div></li>
       <li><div class="box" role="checkbox" aria-checked="false" tabindex="0"></div><div class="txt"><span class="lead-line">Plan to arrive between 9:30–10am, for your first session at 10am.</span> Dress code: wear what makes you feel like you.</div></li>
     </ul>
